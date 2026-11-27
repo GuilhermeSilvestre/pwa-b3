@@ -103,8 +103,8 @@
       },
       {
         "mesa": "Mide",
-        "plano": "Agressivo 100% Day off",
-        "status": "Encerrado",
+        "plano": "Agressivo 100% + Saque",
+        "status": "Agendado",
         "qtd_contratos": 30,
         "daily_drawdown": 1550.00,
         "detalhes": {
