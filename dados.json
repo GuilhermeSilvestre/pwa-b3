@@ -56,7 +56,7 @@
       {
         "mesa": "Mide",
         "plano": "Exame Arrojado 100%",
-        "status": "Fase 1",
+        "status": "Fase 2",
         "qtd_contratos": 20,
         "daily_drawdown": 825.00,
         "detalhes": {
@@ -72,7 +72,7 @@
       {
         "mesa": "Mide",
         "plano": "Exame Conservador 100%",
-        "status": "Fase 1",
+        "status": "Fase 2",
         "qtd_contratos": 10,
         "daily_drawdown": 525.00,
         "detalhes": {
@@ -87,7 +87,7 @@
       },
       {
         "mesa": "Mide",
-        "plano": "Exame Arrojado 100% Day off",
+        "plano": "Arrojado 100% Day Off",
         "status": "Agendado",
         "qtd_contratos": 20,
         "daily_drawdown": 825.00,
@@ -98,6 +98,22 @@
           "codigo": "-",
           "repasse_inicio": "-",
           "margem": "3.300,00"
+        },
+        "operacoes": []
+      },
+      {
+        "mesa": "Mide",
+        "plano": "Agressivo 100% Day off",
+        "status": "Encerrado",
+        "qtd_contratos": 30,
+        "daily_drawdown": 1550.00,
+        "detalhes": {
+          "valor_plano": 337.80,
+          "plataforma_vencimento": "-",
+          "conta_profit": "-",
+          "codigo": "-",
+          "repasse_inicio": "-",
+          "margem": "6.200,00"
         },
         "operacoes": []
       },
