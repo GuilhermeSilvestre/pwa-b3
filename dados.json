@@ -86,9 +86,25 @@
         "operacoes": []
       },
       {
+        "mesa": "Mide",
+        "plano": "Exame Arrojado 100% Day off",
+        "status": "Agendado",
+        "qtd_contratos": 20,
+        "daily_drawdown": 825.00,
+        "detalhes": {
+          "valor_plano": 220.00,
+          "plataforma_vencimento": "-",
+          "conta_profit": "-",
+          "codigo": "-",
+          "repasse_inicio": "-",
+          "margem": "3.300,00"
+        },
+        "operacoes": []
+      },
+      {
         "mesa": "FundingPips",
         "plano": "2STEP Standard 5k",
-        "status": "Fase 1",
+        "status": "Encerrado",
         "qtd_contratos": "-",
         "daily_drawdown": 250.00,
         "detalhes": {
