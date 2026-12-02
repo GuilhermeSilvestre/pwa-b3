@@ -535,7 +535,7 @@
           classeBadge = 'negativo';
         } else {
           textoDias = `Faltam ${diasRestantes} dias até o vencimento`;
-          classeBadge = diasRestantes <= 5 ? 'negativo' : 'positivo';
+          classeBadge = diasRestantes <= 3 ? 'negativo' : 'positivo';
         }
 
         const statusClass = (mesaData.status || '').toLowerCase().includes('real') ? 'ativo' : 'avaliacao';
