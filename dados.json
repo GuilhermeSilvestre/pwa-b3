@@ -50,7 +50,8 @@
           { "mes": "Julho", "valor": 847.08 },
           { "mes": "Agosto", "valor": 728.19 },
           { "mes": "Setembro", "valor": 138.11 },
-          { "mes": "Outubro", "valor": 906.62 }
+          { "mes": "Outubro", "valor": 906.62 },
+          { "mes": "Novembro", "valor": 483.20 }
         ]
       },
       {
@@ -114,6 +115,22 @@
           "codigo": "-",
           "repasse_inicio": "-",
           "margem": "6.200,00"
+        },
+        "operacoes": []
+      },
+      {
+        "mesa": "FundingPips",
+        "plano": "2STEP Standard 5k",
+        "status": "Fase 1",
+        "qtd_contratos": "-",
+        "daily_drawdown": 250.00,
+        "detalhes": {
+          "valor_plano": 180.00,
+          "plataforma_vencimento": "-",
+          "conta_profit": "-",
+          "codigo": "-",
+          "repasse_inicio": "-",
+          "margem": "500,00"
         },
         "operacoes": []
       },
